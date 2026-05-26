@@ -1,0 +1,26 @@
+[
+    {
+        "merged": "C:\\Users\\dev26\\.gradle\\daemon\\9.0.0\\com.example.calleridoverlay.app-mergeDebugResources-36:\\layout\\activity_main.xml",
+        "source": "C:\\Users\\dev26\\.gradle\\daemon\\9.0.0\\com.example.calleridoverlay.app-main-39:\\layout\\activity_main.xml"
+    },
+    {
+        "merged": "C:\\Users\\dev26\\.gradle\\daemon\\9.0.0\\com.example.calleridoverlay.app-mergeDebugResources-36:\\layout\\item_recent_call.xml",
+        "source": "C:\\Users\\dev26\\.gradle\\daemon\\9.0.0\\com.example.calleridoverlay.app-main-39:\\layout\\item_recent_call.xml"
+    },
+    {
+        "merged": "com.example.calleridoverlay.app-mergeDebugResources-36:/layout/activity_fake_call.xml",
+        "source": "com.example.calleridoverlay.app-main-39:/layout/activity_fake_call.xml"
+    },
+    {
+        "merged": "C:\\Users\\dev26\\.gradle\\daemon\\9.0.0\\com.example.calleridoverlay.app-mergeDebugResources-36:\\layout\\activity_fake_call.xml",
+        "source": "C:\\Users\\dev26\\.gradle\\daemon\\9.0.0\\com.example.calleridoverlay.app-main-39:\\layout\\activity_fake_call.xml"
+    },
+    {
+        "merged": "C:\\Users\\dev26\\.gradle\\daemon\\9.0.0\\com.example.calleridoverlay.app-mergeDebugResources-36:\\layout\\item_contact.xml",
+        "source": "C:\\Users\\dev26\\.gradle\\daemon\\9.0.0\\com.example.calleridoverlay.app-main-39:\\layout\\item_contact.xml"
+    },
+    {
+        "merged": "C:\\Users\\dev26\\.gradle\\daemon\\9.0.0\\com.example.calleridoverlay.app-mergeDebugResources-36:\\layout\\view_dial_key.xml",
+        "source": "C:\\Users\\dev26\\.gradle\\daemon\\9.0.0\\com.example.calleridoverlay.app-main-39:\\layout\\view_dial_key.xml"
+    }
+]

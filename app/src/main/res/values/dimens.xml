@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="screen_content_spacing">24dp</dimen>
+    <dimen name="card_corner_radius">28dp</dimen>
+    <dimen name="overlay_enter_offset">72dp</dimen>
+    <dimen name="overlay_exit_offset">48dp</dimen>
+</resources>

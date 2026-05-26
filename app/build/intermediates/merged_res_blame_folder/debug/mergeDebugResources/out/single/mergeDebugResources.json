@@ -1,0 +1,94 @@
+[
+    {
+        "merged": "C:\\Users\\dev26\\.gradle\\daemon\\9.0.0\\com.example.calleridoverlay.app-debug-37:\\layout_item_recent_call.xml.flat",
+        "source": "C:\\Users\\dev26\\.gradle\\daemon\\9.0.0\\com.example.calleridoverlay.app-main-39:\\layout\\item_recent_call.xml"
+    },
+    {
+        "merged": "com.example.calleridoverlay.app-debug-37:/layout_activity_fake_call.xml.flat",
+        "source": "com.example.calleridoverlay.app-main-39:/layout/activity_fake_call.xml"
+    },
+    {
+        "merged": "com.example.calleridoverlay.app-debug-37:/drawable_ic_speaker.xml.flat",
+        "source": "com.example.calleridoverlay.app-main-39:/drawable/ic_speaker.xml"
+    },
+    {
+        "merged": "com.example.calleridoverlay.app-debug-37:/drawable_ic_more.xml.flat",
+        "source": "com.example.calleridoverlay.app-main-39:/drawable/ic_more.xml"
+    },
+    {
+        "merged": "com.example.calleridoverlay.app-debug-37:/drawable_bg_call_activity.xml.flat",
+        "source": "com.example.calleridoverlay.app-main-39:/drawable/bg_call_activity.xml"
+    },
+    {
+        "merged": "C:\\Users\\dev26\\.gradle\\daemon\\9.0.0\\com.example.calleridoverlay.app-debug-37:\\drawable_ic_recents.xml.flat",
+        "source": "C:\\Users\\dev26\\.gradle\\daemon\\9.0.0\\com.example.calleridoverlay.app-main-39:\\drawable\\ic_recents.xml"
+    },
+    {
+        "merged": "com.example.calleridoverlay.app-debug-37:/drawable_ic_bluetooth.xml.flat",
+        "source": "com.example.calleridoverlay.app-main-39:/drawable/ic_bluetooth.xml"
+    },
+    {
+        "merged": "C:\\Users\\dev26\\.gradle\\daemon\\9.0.0\\com.example.calleridoverlay.app-debug-37:\\menu_menu_main.xml.flat",
+        "source": "C:\\Users\\dev26\\.gradle\\daemon\\9.0.0\\com.example.calleridoverlay.app-main-39:\\menu\\menu_main.xml"
+    },
+    {
+        "merged": "com.example.calleridoverlay.app-debug-37:/drawable_ic_add.xml.flat",
+        "source": "com.example.calleridoverlay.app-main-39:/drawable/ic_add.xml"
+    },
+    {
+        "merged": "com.example.calleridoverlay.app-debug-37:/drawable_ic_hold.xml.flat",
+        "source": "com.example.calleridoverlay.app-main-39:/drawable/ic_hold.xml"
+    },
+    {
+        "merged": "C:\\Users\\dev26\\.gradle\\daemon\\9.0.0\\com.example.calleridoverlay.app-debug-37:\\drawable_ic_keypad.xml.flat",
+        "source": "C:\\Users\\dev26\\.gradle\\daemon\\9.0.0\\com.example.calleridoverlay.app-main-39:\\drawable\\ic_keypad.xml"
+    },
+    {
+        "merged": "C:\\Users\\dev26\\.gradle\\daemon\\9.0.0\\com.example.calleridoverlay.app-debug-37:\\layout_activity_fake_call.xml.flat",
+        "source": "C:\\Users\\dev26\\.gradle\\daemon\\9.0.0\\com.example.calleridoverlay.app-main-39:\\layout\\activity_fake_call.xml"
+    },
+    {
+        "merged": "com.example.calleridoverlay.app-debug-37:/drawable_bg_call_controls_card.xml.flat",
+        "source": "com.example.calleridoverlay.app-main-39:/drawable/bg_call_controls_card.xml"
+    },
+    {
+        "merged": "C:\\Users\\dev26\\.gradle\\daemon\\9.0.0\\com.example.calleridoverlay.app-debug-37:\\drawable_ic_contacts.xml.flat",
+        "source": "C:\\Users\\dev26\\.gradle\\daemon\\9.0.0\\com.example.calleridoverlay.app-main-39:\\drawable\\ic_contacts.xml"
+    },
+    {
+        "merged": "C:\\Users\\dev26\\.gradle\\daemon\\9.0.0\\com.example.calleridoverlay.app-debug-37:\\layout_view_dial_key.xml.flat",
+        "source": "C:\\Users\\dev26\\.gradle\\daemon\\9.0.0\\com.example.calleridoverlay.app-main-39:\\layout\\view_dial_key.xml"
+    },
+    {
+        "merged": "C:\\Users\\dev26\\.gradle\\daemon\\9.0.0\\com.example.calleridoverlay.app-debug-37:\\drawable_bg_call_activity.xml.flat",
+        "source": "C:\\Users\\dev26\\.gradle\\daemon\\9.0.0\\com.example.calleridoverlay.app-main-39:\\drawable\\bg_call_activity.xml"
+    },
+    {
+        "merged": "C:\\Users\\dev26\\.gradle\\daemon\\9.0.0\\com.example.calleridoverlay.app-debug-37:\\layout_item_contact.xml.flat",
+        "source": "C:\\Users\\dev26\\.gradle\\daemon\\9.0.0\\com.example.calleridoverlay.app-main-39:\\layout\\item_contact.xml"
+    },
+    {
+        "merged": "C:\\Users\\dev26\\.gradle\\daemon\\9.0.0\\com.example.calleridoverlay.app-debug-37:\\drawable_bg_dial_key.xml.flat",
+        "source": "C:\\Users\\dev26\\.gradle\\daemon\\9.0.0\\com.example.calleridoverlay.app-main-39:\\drawable\\bg_dial_key.xml"
+    },
+    {
+        "merged": "C:\\Users\\dev26\\.gradle\\daemon\\9.0.0\\com.example.calleridoverlay.app-debug-37:\\drawable_bg_main_surface.xml.flat",
+        "source": "C:\\Users\\dev26\\.gradle\\daemon\\9.0.0\\com.example.calleridoverlay.app-main-39:\\drawable\\bg_main_surface.xml"
+    },
+    {
+        "merged": "C:\\Users\\dev26\\.gradle\\daemon\\9.0.0\\com.example.calleridoverlay.app-debug-37:\\drawable_ic_phone.xml.flat",
+        "source": "C:\\Users\\dev26\\.gradle\\daemon\\9.0.0\\com.example.calleridoverlay.app-main-39:\\drawable\\ic_phone.xml"
+    },
+    {
+        "merged": "com.example.calleridoverlay.app-debug-37:/drawable_ic_mute.xml.flat",
+        "source": "com.example.calleridoverlay.app-main-39:/drawable/ic_mute.xml"
+    },
+    {
+        "merged": "C:\\Users\\dev26\\.gradle\\daemon\\9.0.0\\com.example.calleridoverlay.app-debug-37:\\drawable_ic_backspace.xml.flat",
+        "source": "C:\\Users\\dev26\\.gradle\\daemon\\9.0.0\\com.example.calleridoverlay.app-main-39:\\drawable\\ic_backspace.xml"
+    },
+    {
+        "merged": "C:\\Users\\dev26\\.gradle\\daemon\\9.0.0\\com.example.calleridoverlay.app-debug-37:\\layout_activity_main.xml.flat",
+        "source": "C:\\Users\\dev26\\.gradle\\daemon\\9.0.0\\com.example.calleridoverlay.app-main-39:\\layout\\activity_main.xml"
+    }
+]

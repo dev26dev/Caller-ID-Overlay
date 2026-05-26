@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="brand_primary">#00b84b</color>
+    <color name="brand_on_primary">#FFFFFF</color>
+    <color name="brand_primary_container">#E6F8ED</color>
+    <color name="brand_on_primary_container">#003816</color>
+    <color name="brand_surface">#F5F6F7</color>
+    <color name="brand_surface_high">#FFFFFF</color>
+    <color name="brand_on_surface">#000000</color>
+    <color name="brand_outline">#E0E0E0</color>
+    <color name="brand_text_secondary">#757575</color>
+    <color name="samsung_green">#00b84b</color>
+    <color name="samsung_red">#ff453a</color>
+    <color name="samsung_surface_variant">#F2F2F7</color>
+</resources>

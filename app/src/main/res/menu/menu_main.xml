@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/tab_keypad"
+        android:icon="@drawable/ic_keypad"
+        android:title="@string/tab_keypad" />
+    <item
+        android:id="@+id/tab_recents"
+        android:icon="@drawable/ic_recents"
+        android:title="@string/tab_recents" />
+    <item
+        android:id="@+id/tab_contacts"
+        android:icon="@drawable/ic_contacts"
+        android:title="@string/tab_contacts" />
+</menu>
